@@ -1,2 +1,1 @@
-Welcome to the CE888 wiki!
-CE888: Data Science and Decision Making
+Welcome to my CE888: Data Science and Decision Making repository.
